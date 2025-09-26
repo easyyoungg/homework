@@ -1,0 +1,4 @@
+ad_id,old_creative_id,new_creative_id,status,attempts,backup_time
+ad_001,creative_orig_001,creative_xmas_001,succeeded,1,2025-09-26T19:52:06+08:00
+ad_002,creative_orig_002,creative_xmas_002,succeeded,2,2025-09-26T19:52:06+08:00
+ad_003,creative_orig_003,creative_xmas_003,succeeded,1,2025-09-26T19:52:06+08:00
